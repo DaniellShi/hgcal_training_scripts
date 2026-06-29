@@ -1,0 +1,11 @@
+*.out
+logs_gravnet_*
+ckpts_gravnet_*
+aug
+log
+feb
+jan
+jul
+sep
+*.png
+__pycache__/
